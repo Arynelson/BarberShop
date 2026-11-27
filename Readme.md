@@ -129,8 +129,9 @@ This is a fully offline-capable, authentication-protected management system for 
 
 ## ⚙️ Setup & Installation
 1. Clone this repository
-2. Install dependencies
+2. From the repository root, enter the application folder and install dependencies
    ```bash
+   cd BarberShop
    npm install
    ```
 3. Start development with Tauri
